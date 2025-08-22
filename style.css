@@ -1,0 +1,34 @@
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: lightblue;
+}
+
+.container {
+  display: flex;
+align-self: center;
+  flex-wrap: wrap;     /* allow items to wrap into new rows */
+  width: 560px;
+  height: 560px;
+  margin: 20px auto;
+  border: 1px solid black;
+  padding: 10px;
+  
+}
+h1{
+    display: block;
+    text-align: center;
+    background-color: bisque;
+}
+.square {
+  width: 60px;
+  height: 60px;
+  background-color: lightgray;
+  border: 0.5px solid lightpink;
+  box-sizing: border-box;
+}
+/* .square:hover {
+    background-color: black;
+} */
